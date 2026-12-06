@@ -17,6 +17,14 @@
       "createdAt": 1795057200000
     },
     {
+      "id": "ux0mhd3id",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 358,
+      "memo": "鮫洲~光が丘",
+      "createdAt": 1794625200000
+    },
+    {
       "id": "mohraktb6",
       "type": "pasmo",
       "category": "expense",
