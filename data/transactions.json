@@ -17,6 +17,14 @@
       "createdAt": 1795057200000
     },
     {
+      "id": "9u5l258cm",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 230,
+      "memo": "西武バス",
+      "createdAt": 1794711600000
+    },
+    {
       "id": "ux0mhd3id",
       "type": "pasmo",
       "category": "expense",
