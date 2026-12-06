@@ -17,6 +17,14 @@
       "createdAt": 1795057200000
     },
     {
+      "id": "mohraktb6",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 358,
+      "memo": "光が丘~青物横丁",
+      "createdAt": 1794625200000
+    },
+    {
       "id": "5nsiiqybv",
       "type": "pasmo",
       "category": "expense",
