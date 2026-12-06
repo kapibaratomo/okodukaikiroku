@@ -1,6 +1,14 @@
 {
   "transactions": [
     {
+      "id": "lfgu92czl",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 230,
+      "memo": "西武バス",
+      "createdAt": 1797994800000
+    },
+    {
       "id": "2xawp5xih",
       "type": "pasmo",
       "category": "expense",
