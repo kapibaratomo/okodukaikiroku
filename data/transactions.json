@@ -1,6 +1,14 @@
 {
   "transactions": [
     {
+      "id": "79tmkcek2",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 200,
+      "memo": "駐輪場",
+      "createdAt": 1796353200000
+    },
+    {
       "id": "htk2o7hze",
       "type": "pasmo",
       "category": "expense",
