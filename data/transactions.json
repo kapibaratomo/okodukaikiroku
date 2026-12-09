@@ -1,6 +1,14 @@
 {
   "transactions": [
     {
+      "id": "nrowd8rgg",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 189,
+      "memo": "新豊洲~有明",
+      "createdAt": 1796698800000
+    },
+    {
       "id": "59nwef0sc",
       "type": "pasmo",
       "category": "expense",
