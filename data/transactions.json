@@ -1,6 +1,14 @@
 {
   "transactions": [
     {
+      "id": "2vhfm7z8u",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 272,
+      "memo": "国際展示場~品川シーサイド",
+      "createdAt": 1796698800000
+    },
+    {
       "id": "nrowd8rgg",
       "type": "pasmo",
       "category": "expense",
