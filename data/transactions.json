@@ -9,14 +9,6 @@
       "createdAt": 1797994800000
     },
     {
-      "id": "zdpclk0fm",
-      "type": "pasmo",
-      "category": "expense",
-      "amount": 150,
-      "memo": "飲み物",
-      "createdAt": 1797390000000
-    },
-    {
       "id": "gdgy9hiew",
       "type": "pasmo",
       "category": "expense",
@@ -47,6 +39,14 @@
       "amount": 200,
       "memo": "駐輪場",
       "createdAt": 1794884400000
+    },
+    {
+      "id": "zdpclk0fm",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 150,
+      "memo": "飲み物",
+      "createdAt": 1794798000000
     },
     {
       "id": "49dym5fcy",
