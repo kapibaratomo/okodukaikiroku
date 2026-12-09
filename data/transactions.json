@@ -1,6 +1,14 @@
 {
   "transactions": [
     {
+      "id": "93di7dyoq",
+      "type": "pasmo",
+      "category": "expense",
+      "amount": 481,
+      "memo": "品川シーサイド",
+      "createdAt": 1796698800000
+    },
+    {
       "id": "2vhfm7z8u",
       "type": "pasmo",
       "category": "expense",
