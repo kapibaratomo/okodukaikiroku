@@ -25,14 +25,6 @@
       "createdAt": 1795575600000
     },
     {
-      "id": "6tpxuzgnk",
-      "type": "pasmo",
-      "category": "expense",
-      "amount": 200,
-      "memo": "駐輪場",
-      "createdAt": 1795489200000
-    },
-    {
       "id": "lfgu92czl",
       "type": "pasmo",
       "category": "expense",
