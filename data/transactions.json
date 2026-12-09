@@ -3,9 +3,9 @@
     {
       "id": "htk2o7hze",
       "type": "pasmo",
-      "category": "income",
+      "category": "expense",
       "amount": 200,
-      "memo": "チャージ",
+      "memo": "駐輪場",
       "createdAt": 1796266800000
     },
     {
