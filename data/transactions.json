@@ -1,6 +1,14 @@
 {
   "transactions": [
     {
+      "id": "swvckds50",
+      "type": "pasmo",
+      "category": "income",
+      "amount": 5000,
+      "memo": "チャージ",
+      "createdAt": 1796266800000
+    },
+    {
       "id": "w5x2o8csb",
       "type": "pasmo",
       "category": "expense",
